@@ -1,0 +1,20 @@
+# Зависимости
+node_modules/
+package-lock.json
+
+# Сборка
+dist/
+dist-ssr/
+*.local
+
+# Логи
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Редакторы
+.vscode/
+.idea/

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imperative Toggle with jQuery</title>
+    <style>
+        .highlight {
+            background-color: yellow;
+            padding: 10px;
+            transition: background-color 0.3s;
+        }
+        .container {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            padding: 15px;
+            border-radius: 5px;
+        }
+    </style>
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Imperative Approach (jQuery)</h1>
+        <p><em>Direct DOM manipulation</em></p>
+        <button id="toggleBtn">Add Highlight</button>
+        <p id="textParagraph">
+            This is a sample paragraph. Click the button to toggle the highlight effect.
+            In this imperative approach, jQuery directly manipulates the DOM step by step.
+        </p>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            // Imperative approach: directly checking and manipulating DOM
+            $('#toggleBtn').click(function() {
+                // Check current state and manually update DOM
+                if ($('#textParagraph').hasClass('highlight')) {
+                    $('#textParagraph').removeClass('highlight');
+                    $('#toggleBtn').text('Add Highlight');
+                } else {
+                    $('#textParagraph').addClass('highlight');
+                    $('#toggleBtn').text('Remove Highlight');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
